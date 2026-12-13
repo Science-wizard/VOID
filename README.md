@@ -989,3 +989,15 @@ Make VOID feel like a place where curiosity becomes engineering.
 Not just a place that tells people what is missing.
 
 A place that teaches them how to discover it themselves.
+
+⸻
+
+## Implementation — VOID web app
+
+The platform described above is implemented as a React + TypeScript + Vite
+single-page app (deterministic analysis engine, no API key required).
+
+- **Run locally:** `npm install && npm run dev`
+- **Build:** `npm run build` — output goes to `docs/` (GitHub Pages: deploy from `main` / `docs`)
+- **Engine:** `src/lib/engine.ts` — domain-aware gap analysis with Known / Inferred / Unverified evidence labels, prioritisation (Quick Wins / Strategic / Advanced), phased roadmap, and Markdown report export
+- **UI:** `src/App.tsx` — Home (interactive system-completion hero), Analyze, Investigation (Overview / Gap Map / Roadmap / Thought Lab / Report), Explore, Reports. All state persists in `localStorage`.
